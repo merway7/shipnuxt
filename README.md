@@ -1,8 +1,12 @@
 # ShipNuxt
 
-A production-ready Nuxt 4 SaaS starter kit with authentication, billing, admin panel, and everything you need to ship fast.
+**Ship your SaaS in days, not weeks.**
 
-**Tech Stack**: Nuxt 4 + Nuxt UI v3 + Better Auth + Stripe + Drizzle ORM + Resend
+A production-ready Nuxt 4 SaaS boilerplate with auth, billing, dashboard, and admin panel pre-built.
+
+**Tech Stack**: Nuxt 4.3 · Nuxt UI v4 · Better Auth · Stripe · Drizzle ORM · Resend · TypeScript
+
+[Get ShipNuxt ($49)](https://merwander.gumroad.com/l/shipnuxt) · [Live Demo](https://merway7.github.io/shipnuxt-landing/)
 
 ---
 
